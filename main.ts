@@ -11,7 +11,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The entry: the final boss's name.
+// The entry: the final boss's name — a verdict that ends the run.
 const BOSS_NAME = "Vexharion, the Last Verdict";
 
 // Gate limits from the kit's RULES.txt.
